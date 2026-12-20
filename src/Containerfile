@@ -33,7 +33,7 @@ ARG CONTAINERS_BASE_VERSION=0.9.140
 
 # CSharpier releases: https://github.com/belav/csharpier/releases
 # renovate: datasource=nuget depName=CSharpier
-ARG CSHARPIER_VERSION=1.3.0
+ARG CSHARPIER_VERSION=1.4.2
 
 # Obtain the version number from: https://dl.k8s.io/release/stable.txt
 # Version will be something like v1.32.2 but commands below require using the major and minor version only
